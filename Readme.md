@@ -63,7 +63,7 @@ Before running this project, make sure you have:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/quicklearnedu.git
+git clone https://github.com/Vinay-dharmik/quicklearnedu.git
 cd quicklearnedu
 ```
 
@@ -265,7 +265,6 @@ Add new courses by modifying `backend/config/database.js` or through the API.
 ### Getting Help
 - Check the [Google OAuth Setup Guide](./GOOGLE_OAUTH_SETUP.md)
 - Review the [Issues](../../issues) section
-- Contact: your-email@gmail.com
 
 ## 📈 **Performance**
 
@@ -305,9 +304,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 👨‍💻 **Author**
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
-- Email: your-email@gmail.com
+- GitHub: [@yourusername](https://github.com/Vinay-dharmik)
+- LinkedIn: [Your LinkedIn](https://www.linkedin.com/in/vinay-dharmik-36137024a/)
+- Email: vinaydharmik007@gmail.com
 
 ## 🙏 **Acknowledgments**
 
@@ -343,7 +342,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ⭐ **If you found this project helpful, please consider giving it a star!** ⭐
 
-![GitHub stars](https://img.shields.io/github/stars/yourusername/quicklearnedu?style=social)
-![GitHub forks](https://img.shields.io/github/forks/yourusername/quicklearnedu?style=social)
-![GitHub issues](https://img.shields.io/github/issues/yourusername/quicklearnedu)
-![GitHub license](https://img.shields.io/github/license/yourusername/quicklearnedu)
+![GitHub stars](https://img.shields.io/github/stars/Vinay-dharmik/quicklearnedu?style=social)
+![GitHub forks](https://img.shields.io/github/forks/Vinay-dharmik/quicklearnedu?style=social)
+![GitHub issues](https://img.shields.io/github/issues/Vinay-dharmik/quicklearnedu)
+![GitHub license](https://img.shields.io/github/license/Vinay-dharmik/quicklearnedu)
